@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Yusan Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="holy-grail">
+
+        <!-- HEADER -->
+        <header class="header">
+            <h1>Modern Yusan Portal</h1>
+            <p>Holy Grail Layout con CSS Grid Areas</p>
+        </header>
+
+        <!-- NAV -->
+        <nav class="nav">
+            <h3>📘 Navegación</h3>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Tecnología</a></li>
+                <li><a href="#">Deportes</a></li>
+                <li><a href="#">Cultura</a></li>
+                <li><a href="#">Negocios</a></li>
+                <li><a href="#">Salud</a></li>
+                <li><a href="#">Educación</a></li>
+                <li><a href="#">Viajes</a></li>
+            </ul>
+        </nav>
+
+        <!-- MAIN -->
+        <main class="main">
+            <article class="card">
+                <h2>⭐ Contenido Principal</h2>
+
+                <p class="highlight">
+                    <strong>El Holy Grail Layout</strong> es un patrón clásico de diseño web que ha evolucionado con modernas tecnologías CSS.
+                </p>
+
+                <p>Consiste en:</p>
+
+                <ul class="bullet-list">
+                    <li>📍 Header (cabecera)</li>
+                    <li>📍 Navigation (navegación)</li>
+                    <li>📍 Main Content (contenido principal)</li>
+                    <li>📍 Sidebar (barra lateral)</li>
+                    <li>📍 Footer (pie de página)</li>
+                </ul>
+
+                <h3>💻 Implementación con CSS Grid</h3>
+                <p>
+                    Con CSS Grid, este layout es muy sencillo gracias a <b>grid-template-areas</b>.
+                </p>
+
+                <pre class="code">
+.holy-grail {
+  display: grid;
+  grid-template-areas:
+      "header header header"
+      "nav main sidebar"
+      "footer footer footer";
+}
+                </pre>
+
+                <h3>📱 Responsive Design</h3>
+                <p>
+                    El layout se adapta automáticamente a cualquier dispositivo.
+                </p>
+            </article>
+        </main>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h3>📊 Estadísticas</h3>
+
+            <div class="widget card">
+                <h4>🔥 Trending Now</h4>
+                <p>Inteligencia Artificial revoluciona la medicina con diagnósticos 95% más precisos.</p>
+            </div>
+
+            <div class="widget card">
+                <h4>📅 Próximos Eventos</h4>
+                <p>Conferencia Tech 2024 – Silicon Valley.</p>
+                <span class="tag">21 días</span>
+            </div>
+
+            <div class="widget card">
+                <h4>🏆 Top Lectores</h4>
+                <p>Más de 50,000 usuarios activos esta semana.</p>
+            </div>
+
+            <div class="widget card">
+                <h4>📰 Newsletter</h4>
+                <p>Suscríbete para recibir noticias exclusivas.</p>
+            </div>
+        </aside>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>&copy; 2024 Modern Yusan Portal. Todos los derechos reservados.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
